@@ -4,12 +4,12 @@ import { ArrowRight, ChevronDown, Heart, Menu, Minus, Plus, Search, ShoppingBag,
 import './styles.css'
 
 const products = [
-  { id: 1, name: 'Samba OG Shoes', price: '$100', category: 'Originals', color: 'Cloud White / Core Black', image: 'https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=900&q=85', badge: 'Best Seller' },
-  { id: 2, name: 'Gazelle Indoor Shoes', price: '$120', category: 'Originals', color: 'Collegiate Green / Gum', image: 'https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=85' },
-  { id: 3, name: 'Campus 00s Shoes', price: '$110', category: 'Originals', color: 'Grey Six / Off White', image: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85', badge: 'New' },
-  { id: 4, name: 'Ultraboost 5X Shoes', price: '$180', category: 'Running', color: 'Core Black / Lucid Lemon', image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85' },
-  { id: 5, name: 'Adizero Adios Pro 3', price: '$250', category: 'Running', color: 'Cloud White / Solar Red', image: 'https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=900&q=85' },
-  { id: 6, name: 'Forum Low Shoes', price: '$110', category: 'Originals', color: 'Footwear White / Blue', image: 'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=85' },
+  { id: 1, name: 'Samba OG Shoes', price: '$100', category: 'Originals', color: 'Cloud White / Core Black', image: 'https://upload.wikimedia.org/wikipedia/commons/f/fa/Adidas_Samba_OG.jpg?width=900', badge: 'Best Seller' },
+  { id: 2, name: 'Gazelle Indoor Shoes', price: '$120', category: 'Originals', color: 'Collegiate Green / Gum', image: 'https://upload.wikimedia.org/wikipedia/commons/3/3b/Pink_gazelle.jpg?width=900' },
+  { id: 3, name: 'Campus 00s Shoes', price: '$110', category: 'Originals', color: 'Grey Six / Off White', image: 'https://upload.wikimedia.org/wikipedia/commons/f/f5/Adidas_Campus_00s.jpg?width=900', badge: 'New' },
+  { id: 4, name: 'Ultraboost 5X Shoes', price: '$180', category: 'Running', color: 'Core Black / Lucid Lemon', image: 'https://upload.wikimedia.org/wikipedia/commons/5/5a/Adidas_Ultra_Boost_4_running_shoes.jpeg?width=900' },
+  { id: 5, name: 'Adizero Adios Pro 3', price: '$250', category: 'Running', color: 'Cloud White / Solar Red', image: 'https://upload.wikimedia.org/wikipedia/commons/e/ec/Adizero_Adios_Pro_3.jpg?width=900' },
+  { id: 6, name: 'Forum Low Shoes', price: '$110', category: 'Originals', color: 'Footwear White / Blue', image: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Adidas_Forum_High_%26_Low.jpg?width=900' },
 ]
 
 function App() {
@@ -88,7 +88,7 @@ function App() {
           </div>
           <div className="hero-image-wrap">
             <div className="hero-circle">adidas<br /><strong>ORIGINALS</strong></div>
-            <img className="hero-image" src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=1400&q=90" alt="Person wearing white and black adidas sneakers" />
+            <img className="hero-image" src="https://upload.wikimedia.org/wikipedia/commons/5/55/Adidas_sneakers_display_-_several_left_shoes.jpg?width=1400" alt="A display of adidas sneakers" />
             <div className="hero-caption"><span>01</span><span>STREET / EVERYDAY</span></div>
           </div>
         </section>
